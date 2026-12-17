@@ -1,0 +1,6 @@
+name = "realKFull"
+version = "1.0.0"
+defaultTargets = ["RealKFull"]
+
+[[lean_lib]]
+name = "RealKFull"

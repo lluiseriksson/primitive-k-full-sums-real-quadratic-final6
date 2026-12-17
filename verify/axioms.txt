@@ -1,0 +1,74 @@
+'RealKFull.tailBound' does not depend on any axioms
+'RealKFull.logTable' does not depend on any axioms
+'RealKFull.machin' does not depend on any axioms
+'RealKFull.gammaBound' does not depend on any axioms
+'RealKFull.fee' does not depend on any axioms
+'RealKFull.overweight' does not depend on any axioms
+'RealKFull.selection' does not depend on any axioms
+'RealKFull.archSix' does not depend on any axioms
+'RealKFull.leader' does not depend on any axioms
+'RealKFull.archTwelve' does not depend on any axioms
+'RealKFull.gainRows' does not depend on any axioms
+'RealKFull.edgeLogs' does not depend on any axioms
+'RealKFull.edgeGains' does not depend on any axioms
+'RealKFull.lastIncluded' does not depend on any axioms
+'RealKFull.table' does not depend on any axioms
+'RealKFull.row_valid' depends on axioms: [propext, Quot.sound]
+'RealKFull.affine_ratio' depends on axioms: [propext, Quot.sound]
+'RealKFull.tailForm' depends on axioms: [propext, Quot.sound]
+'RealKFull.strict_tail' depends on axioms: [propext, Quot.sound]
+'RealKFull.strict_step' depends on axioms: [propext, Quot.sound]
+'RealKFull.den_pos' depends on axioms: [propext]
+'RealKFull.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.finiteRecipTable' does not depend on any axioms
+'RealKFull.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.smallHeight' depends on axioms: [propext, Quot.sound]
+'RealKFull.increment' does not depend on any axioms
+'RealKFull.starts' does not depend on any axioms
+'RealKFull.propagate' depends on axioms: [propext, Quot.sound]
+'RealKFull.debt_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.word121' depends on axioms: [propext, Quot.sound]
+'RealKFull.word22' depends on axioms: [propext, Quot.sound]
+'RealKFull.closeCosts' does not depend on any axioms
+'RealKFull.ternaryCosts' does not depend on any axioms
+'RealKFull.oddCosts' does not depend on any axioms
+'RealKFull.dyadicTwelve' does not depend on any axioms
+'RealKFull.dyadicSix' does not depend on any axioms
+'RealKFull.selectionStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.productNorm' depends on axioms: [propext, Quot.sound]
+'RealKFull.idealMinors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.residueKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.binaryResidue' depends on axioms: [propext, Quot.sound]
+'RealKFull.pageCover' depends on axioms: [propext, Quot.sound]
+'RealKFull.unitLogTable' does not depend on any axioms
+'RealKFull.exponentLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.factorizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.exceptionalNorm' does not depend on any axioms
+'RealKFull.conjugateClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.primeNorms' does not depend on any axioms
+'RealKFull.splitExceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.traceStep' depends on axioms: [propext, Quot.sound]
+'RealKFull.normStep' depends on axioms: [propext, Quot.sound]
+'RealKFull.signedNorms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.sieve_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.candidates_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.unitSieve' does not depend on any axioms
+'RealKFull.lowerOrder' does not depend on any axioms
+'RealKFull.finiteCounts' does not depend on any axioms
+'RealKFull.terminal' depends on axioms: [propext, Quot.sound]
+'RealKFull.catalogHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.classifiedRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.catalogProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.unitBoxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.consecutiveBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.gapExcludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.euclideanCover' does not depend on any axioms
+'RealKFull.squareTrap' depends on axioms: [propext, Quot.sound]
+'RealKFull.fits_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealKFull.euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
